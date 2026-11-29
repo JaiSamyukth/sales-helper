@@ -1,0 +1,20 @@
+{
+  "name": "sales-helper",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline voice-driven search across your sales brochures, live while you talk to a client.",
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node server/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "minisearch": "^7.2.0",
+    "pdfjs-dist": "^4.10.38",
+    "tar": "^7.4.3",
+    "vosk-browser": "^0.0.8"
+  }
+}
