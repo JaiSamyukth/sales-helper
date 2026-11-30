@@ -8,12 +8,13 @@ It runs **completely offline**. Speech recognition, PDF reading and search all h
 
 ## Start it
 
-1. Install [Node.js](https://nodejs.org) (version 18 or newer) if you don't have it.
-2. **Windows:** double-click `start.bat`. **macOS / Linux:** run `./start.sh`.
+**Windows:** unzip the folder and double-click `start.bat`. That is the only step.
 
-The first run downloads the packages and two speech models (about 80 MB in total). After that it starts in a few seconds with no internet.
+The first time, it downloads what it needs into the folder (Node.js, the app's packages and two speech models, about 150 MB in total) and then opens the app. Nothing is installed on the PC and no admin rights are needed. From the second time on it starts in a few seconds with no internet.
 
-Your browser opens at `http://localhost:4173`. Use **Chrome or Edge**, and click **Allow** when it asks for the microphone. Keep the black window open while you use the app.
+**macOS / Linux:** install [Node.js](https://nodejs.org) 18 or newer, then run `./start.sh`.
+
+Your browser opens at `http://localhost:4173`. Use **Chrome or Edge**, and click **Allow** when it asks for the microphone. Keep the black window open while you use the app; close it to stop.
 
 ## Use it
 
