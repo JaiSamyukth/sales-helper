@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Helper</title>
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{ "imports": { "minisearch": "/vendor/minisearch.js" } }</script>
+<script src="/vendor/vosk.js"></script>
+</head>
+<body>
+<header>
+  <button id="mic" class="mic" data-state="loading" title="Pause or resume listening">
+    <span class="dot"></span><span id="micLabel">Starting…</span><span class="meter"><i id="level"></i></span>
+  </button>
+  <input id="search" type="search" placeholder="Type to search  ( / )" autocomplete="off" spellcheck="false">
+  <div class="spacer"></div>
+  <select id="model" title="Speech model"></select>
+  <button id="docsBtn" class="ghost">Brochures <b id="docCount">0</b></button>
+  <label class="primary">Add PDFs<input id="file" type="file" accept="application/pdf" multiple hidden></label>
+</header>
+
+<div id="docsPanel" class="panel" hidden></div>
+<div id="notice" class="notice" hidden></div>
+
+<nav id="chips" aria-label="Other matches"></nav>
+
+<main>
+  <section id="empty" class="empty">
+    <h1>Drop your brochures here</h1>
+    <p>Add the PDFs you sell from. Then just talk: repeat the client's question out loud, and the answer appears.</p>
+    <p class="hint">Everything stays on this laptop. No internet is used.</p>
+  </section>
+  <article id="answer" hidden>
+    <div class="where"><span id="aDoc"></span><span id="aPage"></span></div>
+    <h1 id="aTitle"></h1>
+    <p id="aText"></p>
+  </article>
+  <aside id="pageWrap" hidden>
+    <div id="pageBox"><canvas id="page"></canvas><div id="hl"></div></div>
+  </aside>
+</main>
+
+<footer>
+  <span class="label">Heard</span>
+  <span id="heard"></span>
+  <span class="keys"><kbd>Right Ctrl</kbd> top suggestion <kbd>1</kbd>–<kbd>4</kbd> pick <kbd>Backspace</kbd> back</span>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

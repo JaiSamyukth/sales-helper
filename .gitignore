@@ -1,0 +1,4 @@
+node_modules/
+models/*.tar.gz
+models/*.part
+.runtime/
